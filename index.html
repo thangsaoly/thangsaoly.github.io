@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thang Saoly | Full Stack Developer</title>
+  <meta name="description" content="Thang Saoly — Full Stack Developer from Phnom Penh, Cambodia. Crafting modern web &amp; mobile applications with React, Node.js, Android &amp; Java." />
+  <meta name="keywords" content="Thang Saoly, Full Stack Developer, React, Node.js, Android, Java, Cambodia, Portfolio" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Thang Saoly | Full Stack Developer" />
+  <meta property="og:description" content="Portfolio of Thang Saoly. Bridging the gap between beautiful design and robust engineering." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://thangsaoly.github.io/" />
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- ===== MOBILE TOGGLE ===== -->
+  <button id="mobile-toggle" class="mobile-toggle" aria-label="Toggle navigation">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <!-- ===== SIDEBAR ===== -->
+  <aside id="sidebar">
+    <div class="sidebar-profile">
+      <img src="assets/img/profile.jpg" alt="Thang Saoly" class="sidebar-avatar" />
+      <h2 class="sidebar-name">Thang Saoly</h2>
+      <p class="sidebar-typing" id="sidebar-typed"></p>
+    </div>
+
+    <div class="sidebar-divider"></div>
+
+    <nav class="sidebar-nav">
+      <ul>
+        <li><a href="#hero"       data-section="hero"       class="active"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="#about"      data-section="about"             ><i class="fa-solid fa-user"></i> About</a></li>
+        <li><a href="#education"  data-section="education"         ><i class="fa-solid fa-graduation-cap"></i> Education</a></li>
+        <li><a href="#experience" data-section="experience"        ><i class="fa-solid fa-briefcase"></i> Experience</a></li>
+        <li><a href="#projects"   data-section="projects"          ><i class="fa-solid fa-code"></i> Projects</a></li>
+        <li><a href="#skills"     data-section="skills"            ><i class="fa-solid fa-layer-group"></i> Skills</a></li>
+        <li><a href="#contact"    data-section="contact"           ><i class="fa-solid fa-envelope"></i> Contact</a></li>
+        <li><a href="#" target="_blank" id="resume-link"           ><i class="fa-solid fa-file-arrow-down"></i> Resume</a></li>
+      </ul>
+    </nav>
+
+    <div class="sidebar-social">
+      <a href="https://github.com/thangsaoly" target="_blank" aria-label="GitHub">
+        <i class="fa-brands fa-github"></i>
+      </a>
+      <a href="https://linkedin.com/in/thangsaoly" target="_blank" aria-label="LinkedIn">
+        <i class="fa-brands fa-linkedin-in"></i>
+      </a>
+      <a href="mailto:thangsaoly@gmail.com" aria-label="Email">
+        <i class="fa-solid fa-envelope"></i>
+      </a>
+    </div>
+  </aside>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main id="main-content">
+
+    <!-- ==================== HERO ==================== -->
+    <section id="hero">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          Available for opportunities
+        </div>
+
+        <p class="hero-greeting">Hello, World! 👋 I'm</p>
+
+        <h1 class="hero-name">Thang <span>Saoly</span></h1>
+
+        <p class="hero-tagline" id="hero-typed"></p>
+
+        <p class="hero-description">
+          Bridging the gap between beautiful design and robust engineering.
+          I craft modern web and mobile applications that are fast, scalable,
+          and a pleasure to use — from pixel-perfect UIs to production-ready APIs.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn-primary">
+            <i class="fa-solid fa-rocket"></i>
+            View My Work
+          </a>
+          <a href="#contact" class="btn-secondary">
+            <i class="fa-solid fa-paper-plane"></i>
+            Get In Touch
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-number" data-target="3" data-suffix="+">0</div>
+            <div class="stat-label">Years Experience</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-target="20" data-suffix="+">0</div>
+            <div class="stat-label">Projects Built</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-target="10" data-suffix="+">0</div>
+            <div class="stat-label">Technologies</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section id="about">
+      <div class="section-header reveal">
+        <p class="section-label">Get to know me</p>
+        <h2 class="section-title">About Me</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-photo-wrap reveal">
+          <img src="assets/img/profile.jpg" alt="Thang Saoly" class="about-photo" />
+        </div>
+
+        <div class="reveal reveal-delay-1">
+          <p class="about-bio">
+            I'm a passionate Full Stack Developer based in Phnom Penh, Cambodia,
+            with a strong focus on building modern, performant web and mobile applications.
+            I love turning complex problems into elegant solutions, and I thrive at
+            the intersection of beautiful design and reliable engineering.
+          </p>
+          <p class="about-bio">
+            Whether it's architecting a scalable back-end with Node.js, crafting
+            pixel-perfect UIs with React, or shipping native Android features with Java —
+            I bring care and craft to every line of code I write.
+          </p>
+
+          <div class="about-info-grid">
+            <div class="about-info-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <span><strong>City:</strong> <span>Phnom Penh, Cambodia</span></span>
+            </div>
+            <div class="about-info-item">
+              <i class="fa-solid fa-envelope"></i>
+              <span><strong>Email:</strong> <span>thangsaoly@gmail.com</span></span>
+            </div>
+            <div class="about-info-item">
+              <i class="fa-brands fa-github"></i>
+              <span><strong>GitHub:</strong> <span>thangsaoly</span></span>
+            </div>
+            <div class="about-info-item">
+              <i class="fa-solid fa-briefcase"></i>
+              <span><strong>Status:</strong> <span>Open to Work</span></span>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn-primary" style="width:fit-content; margin-top:8px;">
+            <i class="fa-solid fa-paper-plane"></i>
+            Say Hello
+          </a>
+        </div>
+      </div>
+
+      <!-- Interests -->
+      <div class="section-header reveal" style="margin-top:64px;">
+        <p class="section-label">What I love</p>
+        <h2 class="section-title">Interests</h2>
+      </div>
+
+      <div class="interests-grid">
+        <div class="interest-card reveal">            <i class="fa-solid fa-globe"></i>    <span>Web Development</span></div>
+        <div class="interest-card reveal reveal-delay-1"><i class="fa-brands fa-android"></i>  <span>Android Dev</span></div>
+        <div class="interest-card reveal reveal-delay-2"><i class="fa-solid fa-brain"></i>     <span>AI / ML</span></div>
+        <div class="interest-card reveal reveal-delay-3"><i class="fa-solid fa-database"></i>  <span>Backend Systems</span></div>
+        <div class="interest-card reveal reveal-delay-1"><i class="fa-solid fa-palette"></i>   <span>UI / UX Design</span></div>
+        <div class="interest-card reveal reveal-delay-2"><i class="fa-solid fa-cloud"></i>     <span>Cloud &amp; DevOps</span></div>
+        <div class="interest-card reveal reveal-delay-3"><i class="fa-solid fa-shield-halved"></i><span>Security</span></div>
+        <div class="interest-card reveal reveal-delay-4"><i class="fa-solid fa-book"></i>      <span>Open Source</span></div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION ==================== -->
+    <section id="education">
+      <div class="section-header reveal">
+        <p class="section-label">Academic Background</p>
+        <h2 class="section-title">Education</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-card">
+            <span class="timeline-year">2021 — 2025</span>
+            <h3 class="timeline-title">Bachelor of Science in Computer Science</h3>
+            <p class="timeline-institution">Royal University of Phnom Penh (RUPP)</p>
+            <p class="timeline-description">
+              Focused on software engineering, algorithms, data structures, and web technologies.
+              Graduated with a strong academic record and hands-on project experience.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal reveal-delay-1">
+          <div class="timeline-card">
+            <span class="timeline-year">2020 — 2021</span>
+            <h3 class="timeline-title">Foundation in Information Technology</h3>
+            <p class="timeline-institution">Institute of Technology of Cambodia (ITC)</p>
+            <p class="timeline-description">
+              Completed foundational coursework in programming, mathematics, networking, and
+              database systems, establishing a solid technical base.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal reveal-delay-2">
+          <div class="timeline-card">
+            <span class="timeline-year">2023</span>
+            <h3 class="timeline-title">Full Stack Web Development Bootcamp</h3>
+            <p class="timeline-institution">Self-study · Online Certification</p>
+            <p class="timeline-description">
+              Completed intensive training in React, Node.js, Express, MongoDB, and REST API design.
+              Built multiple full-stack projects to reinforce practical skills.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE ==================== -->
+    <section id="experience">
+      <div class="section-header reveal">
+        <p class="section-label">Professional Journey</p>
+        <h2 class="section-title">Experience</h2>
+      </div>
+
+      <div class="experience-grid">
+        <div class="exp-card reveal">
+          <div>
+            <p class="exp-role">Full Stack Developer</p>
+            <p class="exp-company">Freelance / Personal Projects</p>
+          </div>
+          <span class="exp-period">2023 — Present</span>
+          <p class="exp-description">
+            Designing and building full-stack web applications for clients and personal ventures.
+            Delivering end-to-end solutions from UI design to API development and cloud deployment.
+            Working with React, Node.js, Express, PostgreSQL, and modern tooling.
+          </p>
+          <div class="exp-tags">
+            <span class="exp-tag">React</span>
+            <span class="exp-tag">Node.js</span>
+            <span class="exp-tag">PostgreSQL</span>
+            <span class="exp-tag">Express</span>
+            <span class="exp-tag">REST APIs</span>
+          </div>
+        </div>
+
+        <div class="exp-card reveal reveal-delay-1">
+          <div>
+            <p class="exp-role">Android Developer (Intern)</p>
+            <p class="exp-company">Local Tech Startup — Phnom Penh</p>
+          </div>
+          <span class="exp-period">2022 — 2023</span>
+          <p class="exp-description">
+            Developed and maintained Android application features using Java and Android SDK.
+            Collaborated with the design team to implement UI components and integrated RESTful
+            APIs for data fetching, improving app performance and user experience.
+          </p>
+          <div class="exp-tags">
+            <span class="exp-tag">Java</span>
+            <span class="exp-tag">Android SDK</span>
+            <span class="exp-tag">REST APIs</span>
+            <span class="exp-tag">Retrofit</span>
+            <span class="exp-tag">SQLite</span>
+          </div>
+        </div>
+
+        <div class="exp-card reveal reveal-delay-2">
+          <div>
+            <p class="exp-role">Web Developer (Part-time)</p>
+            <p class="exp-company">University Project Team — RUPP</p>
+          </div>
+          <span class="exp-period">2021 — 2022</span>
+          <p class="exp-description">
+            Built and maintained web applications for university research projects.
+            Developed interactive front-end interfaces and integrated back-end services,
+            collaborating with peers to deliver working products under academic deadlines.
+          </p>
+          <div class="exp-tags">
+            <span class="exp-tag">HTML/CSS</span>
+            <span class="exp-tag">JavaScript</span>
+            <span class="exp-tag">PHP</span>
+            <span class="exp-tag">MySQL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS ==================== -->
+    <section id="projects">
+      <div class="section-header reveal">
+        <p class="section-label">Things I've built</p>
+        <h2 class="section-title">Projects</h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <div class="project-card reveal">
+          <div class="project-banner">
+            <i class="fa-solid fa-cart-shopping project-banner-icon"></i>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">E-Commerce Platform</h3>
+            <p class="project-desc">A full-stack e-commerce web app with product listings, cart management, user authentication, order tracking, and an admin dashboard.</p>
+            <div class="project-footer">
+              <div class="project-stack">
+                <span>React</span><span>Node.js</span><span>MongoDB</span><span>Stripe</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/thangsaoly" target="_blank" class="project-link" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="project-link" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal reveal-delay-1">
+          <div class="project-banner">
+            <i class="fa-solid fa-comments project-banner-icon"></i>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Real-Time Chat App</h3>
+            <p class="project-desc">A real-time messaging application with WebSocket support, private rooms, user presence indicators, and message history persistence.</p>
+            <div class="project-footer">
+              <div class="project-stack">
+                <span>React</span><span>Socket.io</span><span>Express</span><span>PostgreSQL</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/thangsaoly" target="_blank" class="project-link" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="project-link" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal reveal-delay-2">
+          <div class="project-banner">
+            <i class="fa-brands fa-android project-banner-icon"></i>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Task Manager Android App</h3>
+            <p class="project-desc">A native Android productivity app with task scheduling, reminders, categories, and offline-first local database storage.</p>
+            <div class="project-footer">
+              <div class="project-stack">
+                <span>Java</span><span>Android SDK</span><span>Room DB</span><span>WorkManager</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/thangsaoly" target="_blank" class="project-link" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal reveal-delay-1">
+          <div class="project-banner">
+            <i class="fa-solid fa-chart-line project-banner-icon"></i>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Analytics Dashboard</h3>
+            <p class="project-desc">A responsive admin dashboard with data visualization charts, KPI cards, filterable tables, and dark mode — built fully from scratch.</p>
+            <div class="project-footer">
+              <div class="project-stack">
+                <span>React</span><span>Recharts</span><span>Node.js</span><span>REST API</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/thangsaoly" target="_blank" class="project-link" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="project-link" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal reveal-delay-2">
+          <div class="project-banner">
+            <i class="fa-solid fa-robot project-banner-icon"></i>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">AI Chatbot Integration</h3>
+            <p class="project-desc">Integrated an AI chatbot into a web app using OpenAI's API, with streaming responses, conversation history, and a polished chat UI.</p>
+            <div class="project-footer">
+              <div class="project-stack">
+                <span>React</span><span>OpenAI API</span><span>Node.js</span><span>TypeScript</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/thangsaoly" target="_blank" class="project-link" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal reveal-delay-3">
+          <div class="project-banner">
+            <i class="fa-solid fa-briefcase project-banner-icon"></i>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">This Portfolio</h3>
+            <p class="project-desc">My personal developer portfolio — built with pure HTML, CSS &amp; JavaScript. Features a fixed sidebar, typing animation, scroll-reveal effects, and a premium black/yellow theme.</p>
+            <div class="project-footer">
+              <div class="project-stack">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/thangsaoly/thangsaoly.github.io" target="_blank" class="project-link" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://thangsaoly.github.io" target="_blank" class="project-link" aria-label="Live Site"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS ==================== -->
+    <section id="skills">
+      <div class="section-header reveal">
+        <p class="section-label">My Toolbox</p>
+        <h2 class="section-title">Skills</h2>
+      </div>
+
+      <div class="skills-container">
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title">Frontend</h3>
+          <div class="skill-tags">
+            <span class="skill-tag"><i class="fa-brands fa-react"></i> React</span>
+            <span class="skill-tag"><i class="fa-brands fa-js"></i> JavaScript</span>
+            <span class="skill-tag">TypeScript</span>
+            <span class="skill-tag"><i class="fa-brands fa-html5"></i> HTML5</span>
+            <span class="skill-tag"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+            <span class="skill-tag">Tailwind CSS</span>
+            <span class="skill-tag">Redux</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal reveal-delay-1">
+          <h3 class="skill-group-title">Backend</h3>
+          <div class="skill-tags">
+            <span class="skill-tag"><i class="fa-brands fa-node-js"></i> Node.js</span>
+            <span class="skill-tag">Express.js</span>
+            <span class="skill-tag"><i class="fa-brands fa-java"></i> Java</span>
+            <span class="skill-tag">REST APIs</span>
+            <span class="skill-tag">GraphQL</span>
+            <span class="skill-tag">Socket.io</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal reveal-delay-2">
+          <h3 class="skill-group-title">Mobile</h3>
+          <div class="skill-tags">
+            <span class="skill-tag"><i class="fa-brands fa-android"></i> Android</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">Android SDK</span>
+            <span class="skill-tag">Room DB</span>
+            <span class="skill-tag">Retrofit</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal reveal-delay-1">
+          <h3 class="skill-group-title">Databases</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">SQLite</span>
+            <span class="skill-tag">Redis</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal reveal-delay-2">
+          <h3 class="skill-group-title">Tools &amp; DevOps</h3>
+          <div class="skill-tags">
+            <span class="skill-tag"><i class="fa-brands fa-git-alt"></i> Git</span>
+            <span class="skill-tag"><i class="fa-brands fa-github"></i> GitHub</span>
+            <span class="skill-tag"><i class="fa-brands fa-docker"></i> Docker</span>
+            <span class="skill-tag">Linux</span>
+            <span class="skill-tag">CI/CD</span>
+            <span class="skill-tag">Vercel</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal reveal-delay-3">
+          <h3 class="skill-group-title">Other</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Figma</span>
+            <span class="skill-tag">Agile / Scrum</span>
+            <span class="skill-tag">Postman</span>
+            <span class="skill-tag">Jest</span>
+            <span class="skill-tag">VS Code</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section id="contact">
+      <div class="section-header reveal">
+        <p class="section-label">Let's talk</p>
+        <h2 class="section-title">Contact</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="reveal">
+          <p class="contact-intro">
+            I'm currently open to new opportunities, collaborations, or just a friendly
+            conversation about tech. Whether you have a project in mind or want to say
+            hello — my inbox is always open!
+          </p>
+
+          <div class="contact-links">
+            <a href="mailto:thangsaoly@gmail.com" class="contact-link-item">
+              <div class="contact-link-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <p class="contact-link-label">Email</p>
+                <p class="contact-link-value">thangsaoly@gmail.com</p>
+              </div>
+            </a>
+            <a href="https://github.com/thangsaoly" target="_blank" class="contact-link-item">
+              <div class="contact-link-icon"><i class="fa-brands fa-github"></i></div>
+              <div>
+                <p class="contact-link-label">GitHub</p>
+                <p class="contact-link-value">github.com/thangsaoly</p>
+              </div>
+            </a>
+            <a href="https://linkedin.com/in/thangsaoly" target="_blank" class="contact-link-item">
+              <div class="contact-link-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+              <div>
+                <p class="contact-link-label">LinkedIn</p>
+                <p class="contact-link-value">linkedin.com/in/thangsaoly</p>
+              </div>
+            </a>
+            <a href="https://thangsaoly.vercel.app" target="_blank" class="contact-link-item">
+              <div class="contact-link-icon"><i class="fa-solid fa-globe"></i></div>
+              <div>
+                <p class="contact-link-label">Previous Portfolio</p>
+                <p class="contact-link-value">thangsaoly.vercel.app</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="reveal reveal-delay-1">
+          <!-- Replace YOUR_FORM_ID with your actual Formspree form ID -->
+          <form id="contact-form" class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <div class="form-group">
+              <label for="contact-name">Your Name</label>
+              <input type="text" id="contact-name" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email Address</label>
+              <input type="email" id="contact-email" name="email" placeholder="john@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <input type="text" id="contact-subject" name="subject" placeholder="Project Collaboration" />
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" placeholder="Tell me about your project or idea..." required></textarea>
+            </div>
+            <button type="submit" class="form-submit" id="submit-btn">
+              <i class="fa-solid fa-paper-plane"></i>
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+      <p>Designed &amp; Built by <span>Thang Saoly</span> &mdash; &copy; <span id="footer-year">2025</span>. All rights reserved.</p>
+    </footer>
+
+  </main>
+
+  <!-- Mobile sidebar overlay -->
+  <div id="sidebar-overlay" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.7);z-index:100;"></div>
+
+  <!-- Main JS -->
+  <script src="assets/js/main.js"></script>
+  <script>
+    // Dynamic footer year
+    document.getElementById('footer-year').textContent = new Date().getFullYear();
+
+    // Mobile overlay close behaviour
+    const overlay = document.getElementById('sidebar-overlay');
+    const sidebar = document.getElementById('sidebar');
+    const toggle  = document.getElementById('mobile-toggle');
+
+    if (overlay) {
+      overlay.addEventListener('click', () => {
+        sidebar.classList.remove('open');
+        toggle.classList.remove('open');
+        overlay.style.display = 'none';
+        document.body.style.overflow = '';
+      });
+    }
+
+    if (toggle) {
+      toggle.addEventListener('click', () => {
+        const isOpen = sidebar.classList.contains('open');
+        if (overlay) overlay.style.display = isOpen ? 'block' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>
