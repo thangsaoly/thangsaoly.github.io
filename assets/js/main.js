@@ -58,12 +58,19 @@ function renderPortfolioData() {
   if (personal) {
     const heroBadge = document.querySelector('.hero-badge');
     if (heroBadge && personal.badge) {
-      heroBadge.innerHTML = `<span class="dot"></span> ${escapeHTML(personal.badge)}`;
+      heroBadge.innerHTML = `
+        <span class="badge-ping" aria-hidden="true"></span>
+        <span class="badge-text">${escapeHTML(personal.badge)}</span>
+        <i class="fa-solid fa-arrow-right badge-arrow" aria-hidden="true"></i>`;
     }
 
     const heroGreeting = document.querySelector('.hero-greeting');
     if (heroGreeting && personal.greeting) {
-      heroGreeting.textContent = personal.greeting;
+      if (personal.greeting.startsWith('$ ')) {
+        heroGreeting.innerHTML = `<span class="greeting-prompt">$</span> ${escapeHTML(personal.greeting.slice(2))}`;
+      } else {
+        heroGreeting.textContent = personal.greeting;
+      }
     }
 
     const heroName = document.querySelector('.hero-name');
@@ -91,6 +98,17 @@ function renderPortfolioData() {
           </div>`
         )
         .join('');
+    }
+
+    const heroVisualImg = document.querySelector('.hero-visual-img');
+    if (heroVisualImg && personal.heroIllustration) {
+      heroVisualImg.src = personal.heroIllustration;
+      heroVisualImg.alt = personal.heroIllustrationAlt || `${personal.name || 'Developer'} coding at desk`;
+    }
+
+    const heroVisualStatus = document.getElementById('hero-visual-status');
+    if (heroVisualStatus && personal.heroIllustrationStatus) {
+      heroVisualStatus.textContent = personal.heroIllustrationStatus;
     }
   }
 
@@ -192,21 +210,31 @@ function renderPortfolioData() {
           const linksHtml = [];
           if (item.githubUrl) {
             linksHtml.push(`
-              <a href="${escapeHTML(item.githubUrl)}" target="_blank" class="project-link" aria-label="GitHub">
+              <a href="${escapeHTML(item.githubUrl)}" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub Repository" title="GitHub Repository">
                 <i class="fa-brands fa-github"></i>
+              </a>`);
+          }
+          if (item.githubFrontendUrl) {
+            linksHtml.push(`
+              <a href="${escapeHTML(item.githubFrontendUrl)}" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="Frontend GitHub Repository" title="Frontend Repository">
+                <i class="fa-solid fa-display"></i>
               </a>`);
           }
           if (item.liveUrl) {
             linksHtml.push(`
-              <a href="${escapeHTML(item.liveUrl)}" target="_blank" class="project-link" aria-label="Live Demo">
+              <a href="${escapeHTML(item.liveUrl)}" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="Live Demo" title="Live Demo">
                 <i class="fa-solid fa-arrow-up-right-from-square"></i>
               </a>`);
           }
 
+          const bannerContent = item.image
+            ? `<img src="${escapeHTML(item.image)}" alt="${escapeHTML(item.title)} poster" class="project-banner-img" loading="lazy" decoding="async" />`
+            : `<i class="${escapeHTML(item.icon || 'fa-solid fa-code')} project-banner-icon"></i>`;
+
           return `
           <div class="project-card reveal ${delayClasses[idx % delayClasses.length]}">
-            <div class="project-banner">
-              <i class="${escapeHTML(item.icon || 'fa-solid fa-code')} project-banner-icon"></i>
+            <div class="project-banner${item.image ? ' has-image' : ''}">
+              ${bannerContent}
             </div>
             <div class="project-body">
               <h3 class="project-title">${escapeHTML(item.title)}</h3>

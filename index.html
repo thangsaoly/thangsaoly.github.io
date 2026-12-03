@@ -48,7 +48,7 @@
         <li><a href="#projects"   data-section="projects"          ><i class="fa-solid fa-code"></i> Projects</a></li>
         <li><a href="#skills"     data-section="skills"            ><i class="fa-solid fa-layer-group"></i> Skills</a></li>
         <li><a href="#contact"    data-section="contact"           ><i class="fa-solid fa-envelope"></i> Contact</a></li>
-        <li><a href="#" target="_blank" id="resume-link"           ><i class="fa-solid fa-file-arrow-down"></i> Resume</a></li>
+        <li><a href="https://drive.google.com/file/d/1R9QKTbKD7qU-zkLbUY34Ceixq5klWwnd/view?usp=sharing" target="_blank" rel="noopener noreferrer" id="resume-link"><i class="fa-solid fa-file-arrow-down"></i> Resume</a></li>
       </ul>
     </nav>
 
@@ -60,29 +60,47 @@
 
     <!-- ==================== HERO ==================== -->
     <section id="hero">
-      <div class="hero-content">
-        <div class="hero-badge"></div>
+      <div class="hero-wrapper">
+        <div class="hero-content">
+          <a href="#contact" class="hero-badge"></a>
 
-        <p class="hero-greeting"></p>
+          <p class="hero-greeting"></p>
 
-        <h1 class="hero-name"></h1>
+          <h1 class="hero-name"></h1>
 
-        <p class="hero-tagline" id="hero-typed"></p>
+          <p class="hero-tagline" id="hero-typed"></p>
 
-        <p class="hero-description"></p>
+          <p class="hero-description"></p>
 
-        <div class="hero-cta">
-          <a href="#projects" class="btn-primary">
-            <i class="fa-solid fa-rocket"></i>
-            View My Work
-          </a>
-          <a href="#contact" class="btn-secondary">
-            <i class="fa-solid fa-paper-plane"></i>
-            Get In Touch
-          </a>
+          <div class="hero-cta">
+            <a href="#projects" class="btn-primary">
+              <i class="fa-solid fa-rocket"></i>
+              View My Work
+            </a>
+            <a href="#contact" class="btn-secondary">
+              <i class="fa-solid fa-paper-plane"></i>
+              Get In Touch
+            </a>
+          </div>
         </div>
 
-        <div class="hero-stats"></div>
+        <div class="hero-side">
+          <div class="hero-visual">
+            <div class="hero-visual-frame">
+              <img
+                src="assets/img/dev-desk.jpg"
+                alt="Developer coding at desk"
+                class="hero-visual-img"
+              />
+              <div class="hero-visual-caption">
+                <span class="dot"></span>
+                <span id="hero-visual-status">focused_mode.exe</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-stats"></div>
+        </div>
       </div>
     </section>
 
@@ -94,18 +112,20 @@
       </div>
 
       <div class="about-grid">
-        <div class="about-photo-wrap reveal">
-          <img src="assets/img/profile.jpg" alt="About Photo" class="about-photo" />
+        <div class="about-media reveal">
+          <div class="about-photo-wrap">
+            <img src="assets/img/profile.jpg" alt="About Photo" class="about-photo" />
+          </div>
+
+          <a href="#contact" class="btn-primary about-cta">
+            <i class="fa-solid fa-paper-plane"></i>
+            Say Hello
+          </a>
         </div>
 
         <div class="reveal reveal-delay-1">
           <div id="about-bio-container"></div>
           <div class="about-info-grid"></div>
-
-          <a href="#contact" class="btn-primary" style="width:fit-content; margin-top:8px;">
-            <i class="fa-solid fa-paper-plane"></i>
-            Say Hello
-          </a>
         </div>
       </div>
 

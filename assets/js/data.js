@@ -13,11 +13,15 @@ const portfolioData = {
     lastName: "Saoly",
     title: "Full Stack Developer",
     avatar: "assets/img/profile.jpg",
-    badge: "Available for opportunities",
-    greeting: "Hello, World! I'm",
+    heroIllustration: "assets/img/dev-desk.jpg",
+    heroIllustrationAlt: "Illustration of Thang Saoly coding at his desk",
+    heroIllustrationStatus: "focused_mode.exe",
+    badge: "Ready for the next big build",
+    greeting: "$ whoami",
     heroDescription:
       "Bridging the gap between beautiful design and robust engineering. I craft modern web and mobile applications that are fast, scalable, and a pleasure to use — from pixel-perfect UIs to production-ready APIs.",
-    resumeUrl: "#", // Add link to your PDF resume here (e.g. "assets/resume.pdf")
+    resumeUrl:
+      "https://drive.google.com/file/d/1R9QKTbKD7qU-zkLbUY34Ceixq5klWwnd/view?usp=sharing",
 
     // Animated typing words on the hero and sidebar
     typingStrings: [
@@ -147,58 +151,55 @@ const portfolioData = {
 
   projects: [
     {
+      title: "TOUB POS",
+      description:
+        "A multi-tenant Point-of-Sale system with a layered Express.js backend, JWT authentication, transactional order creation, KHQR checkout, and real-time Telegram kitchen dispatch.",
+      image: "assets/img/projects/toub-pos.webp",
+      icon: "fa-solid fa-cash-register",
+      tags: ["Node.js", "Express", "MySQL", "Sequelize", "JWT", "React"],
+      githubUrl: "https://github.com/sothyvan/TOUB_POS",
+      liveUrl: null,
+    },
+    {
       title: "Self-Planning Travel Planner",
       description:
-        "A full-stack travel companion web app featuring AI-powered trip planning via OpenRouter, itinerary organizers, to-do lists, and real-time budget management.",
+        "An AI-powered full-stack travel companion unifying trip planning, itineraries, budgets, to-do lists, and a contextual OpenRouter AI assistant into one dashboard.",
+      image: "assets/img/projects/travel-planner.webp",
       icon: "fa-solid fa-plane-departure",
-      tags: ["React", "OpenRouter API", "Node.js", "Tailwind CSS", "JavaScript"],
+      tags: ["React", "Express", "SQLite", "OpenRouter AI", "Tailwind CSS"],
       githubUrl: "https://github.com/thangsaoly/self-planning-react",
+      liveUrl: null,
+    },
+    {
+      title: "Vehicle Rental Management System (VRMS)",
+      description:
+        "A full-stack enterprise system for managing vehicle fleets, rentals, customers, payments, and staff with Spring Boot + JWT role-based access control and a React dashboard.",
+      image: "assets/img/projects/vrms.webp",
+      icon: "fa-solid fa-car",
+      tags: ["Java", "Spring Boot", "MySQL", "React", "JWT", "Tailwind CSS"],
+      githubUrl: "https://github.com/Ryuo-chhi/Vehicle-Rental-Management-System-Main-",
+      githubFrontendUrl: "https://github.com/Ryuo-chhi/Frontend_VehicleRent",
+      liveUrl: null,
+    },
+    {
+      title: "ZeroL Launcher",
+      description:
+        "A minimalist, power-efficient Android home launcher crafted with Jetpack Compose. Built for distraction-free focus and silky-smooth 120Hz performance.",
+      image: "assets/img/projects/zerol-launcher.webp",
+      icon: "fa-solid fa-mobile-screen",
+      tags: ["Kotlin", "Jetpack Compose", "Android SDK", "MVVM", "Coroutines"],
+      githubUrl: "https://github.com/thangsaoly/ZeroLLauncher",
       liveUrl: null,
     },
     {
       title: "Lofinuous",
       description:
-        "An ad-free Lo-Fi Radio Android streaming app designed for focused study and work sessions. Plays continuous, curated Lo-Fi radio stations with background playback.",
+        "An ad-free Lo-Fi Radio Android streaming app with a built-in study timer, background playback, and curated continuous stations for focused work sessions.",
+      image: "assets/img/projects/lofinuous.webp",
       icon: "fa-solid fa-radio",
-      tags: ["Kotlin", "Jetpack Compose", "Android SDK", "ExoPlayer", "Room DB"],
+      tags: ["Kotlin", "Jetpack Compose", "ExoPlayer", "Hilt", "Coroutines"],
       githubUrl: "https://github.com/thangsaoly/Lofinuous",
       liveUrl: null,
-    },
-    {
-      title: "ZeroLLauncher",
-      description:
-        "A minimalist, power-efficient Android home launcher crafted with Jetpack Compose. Designed for minimalists who want a distraction-free, customizable smartphone experience.",
-      icon: "fa-solid fa-mobile-screen",
-      tags: ["Kotlin", "Jetpack Compose", "Android SDK", "Material 3"],
-      githubUrl: "https://github.com/thangsaoly/ZeroLLauncher",
-      liveUrl: null,
-    },
-    {
-      title: "ToubPOS",
-      description:
-        "Full-stack Point of Sale (POS) system with a layered Express.js backend, JWT authentication, transactional order creation, and payment webhook integrations.",
-      icon: "fa-solid fa-cash-register",
-      tags: ["Node.js", "Express", "MySQL", "REST API", "JWT"],
-      githubUrl: "https://github.com/sothyvan/TOUB_POS",
-      liveUrl: null,
-    },
-    {
-      title: "Self-Planning Travel Planner - AI Chatbot Integration",
-      description:
-        "Integrated an AI chatbot into a web app using OpenRouter API, with streaming responses, conversation history, and a polished chat UI.",
-      icon: "fa-solid fa-robot",
-      tags: ["React", "OpenRouter API", "Node.js", "JavaScript"],
-      githubUrl: "https://github.com/thangsaoly/self-planning-react",
-      liveUrl: null,
-    },
-    {
-      title: "This Portfolio",
-      description:
-        "My personal developer portfolio — built with pure HTML, CSS & JavaScript. Features a fixed sidebar, typing animation, scroll-reveal effects, and a premium black/yellow theme.",
-      icon: "fa-solid fa-briefcase",
-      tags: ["HTML", "CSS", "JavaScript"],
-      githubUrl: "https://github.com/thangsaoly/thangsaoly.github.io",
-      liveUrl: "https://thangsaoly.github.io",
     },
   ],
 
