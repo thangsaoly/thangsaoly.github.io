@@ -168,7 +168,7 @@ const portfolioData = {
       icon: "fa-solid fa-plane-departure",
       tags: ["React", "Express", "SQLite", "OpenRouter AI", "Tailwind CSS"],
       githubUrl: "https://github.com/thangsaoly/self-planning-react",
-      liveUrl: null,
+      liveUrl: "https://self-planning.netlify.app/",
     },
     {
       title: "Vehicle Rental Management System (VRMS)",
